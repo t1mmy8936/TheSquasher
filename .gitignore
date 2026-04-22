@@ -1,0 +1,18 @@
+# PyInstaller build outputs
+build/
+dist/
+*.spec
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Test/temp files
+*.lz
+*.xz
+compress_restored.py
+compressed_test.lz
+restored_test.py
+
+# macOS
+.DS_Store
